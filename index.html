@@ -1,0 +1,813 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sri Asri Napitupulu — Mahasiswa Informatika &amp; Design UI/UX &amp; Web Development</title>
+  <meta name="description" content="Portofolio pribadi Sri Asri Napitupulu — Mahasiswa Informatika di Universitas Islam Negeri Sultan Maulana Hasanuddin Banten yang berfokus pada UI/UX Design dan Web Development.">
+
+  <!-- Google Fonts: Space Grotesk & DM Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#home">Lewati ke konten utama</a>
+
+  <!-- =========================================================
+       BILAH NAVIGASI MENEMPEL (STICKY NAVIGATION BAR)
+       Ubah item menu atau teks logo merek di bagian ini.
+       ========================================================= -->
+  <header class="site-header" id="siteHeader">
+    <nav class="navbar container" aria-label="Navigasi Utama">
+      <a href="#home" class="brand-logo" aria-label="Beranda ASRI">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>Asri Napitupulu</span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="navToggle"
+        aria-label="Buka atau tutup menu navigasi"
+        aria-expanded="false"
+        aria-controls="navMenu"
+      >
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <div class="nav-menu" id="navMenu">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#home" class="nav-link active">Beranda</a></li>
+          <li><a href="#about" class="nav-link">Tentang</a></li>
+          <li><a href="#education" class="nav-link">Pendidikan</a></li>
+          <li><a href="#skills" class="nav-link">Keahlian</a></li>
+          <li><a href="#experience" class="nav-link">Pengalaman</a></li>
+          <li><a href="#certificates" class="nav-link">Sertifikat</a></li>
+          <li><a href="#projects" class="nav-link">Proyek</a></li>
+          <li><a href="#contact" class="nav-link">Kontak</a></li>
+        </ul>
+        <a href="#contact" class="btn btn-primary btn-sm nav-cta">Mari Terhubung</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         BAGIAN UTAMA (HERO SECTION)
+         ========================================================= -->
+    <section class="hero section" id="home">
+      <div class="hero-backdrop" aria-hidden="true">
+        <span class="orb orb-1"></span>
+        <span class="orb orb-2"></span>
+        <span class="orb orb-3"></span>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="eyebrow-pill">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>Mahasiswa Informatika &middot; Design UI/UX &middot; Web Development</span>
+          </div>
+
+          <h1 class="hero-title">Halo, Saya Sri Asri Napitupulu.</h1>
+          <p class="hero-subtitle">Mahasiswa Informatika | UI/UX Design & Web Developer</p>
+
+          <p class="hero-intro">
+            Halo! Saya Asri, mahasiswa semester 5 Program Studi Informatika di Universitas Islam Negeri Sultan Maulana Hasanuddin Banten.
+            Saya memiliki ketertarikan pada teknologi, UI/UX Design, dan Web Development. Saya senang mengeksplorasi ide, mempelajari hal baru, serta mengembangkan sesuatu dengan memperhatikan kreativitas, ketelitian, dan kerapian.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <span>Jelajahi Proyek Saya</span>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6"/>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">Hubungi Saya</a>
+          </div>
+
+          <div class="hero-meta">
+            <div class="meta-item">
+              <span class="meta-label">Universitas</span>
+              <span class="meta-value">UIN SMH Banten &middot; Semester 5</span>
+            </div>
+            <div class="meta-divider" aria-hidden="true"></div>
+            <div class="meta-item">
+              <span class="meta-label">Bidang Minat</span>
+              <span class="meta-value">UI/UX Design &amp; Web Development</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="portrait-stage">
+            <div class="portrait-shape-back" aria-hidden="true"></div>
+            <div class="portrait-ring" aria-hidden="true"></div>
+            <figure class="portrait-frame">
+              <img
+                src="assets/images/profile.jpg"
+                alt="Foto profil Sri Asri Napitupulu"
+                class="portrait-img"
+                width="457"
+                height="763"
+              >
+            </figure>
+
+            <div class="floating-badge badge-top" aria-hidden="true">
+              <span class="badge-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 3l1.9 5.8H20l-4.9 3.6 1.9 5.8L12 14.6 7 18.2l1.9-5.8L4 8.8h6.1L12 3z"/>
+                </svg>
+              </span>
+              <div>
+                <strong>4 Proyek Individu</strong>
+                <span>Figma &amp; Frontend Development</span>
+              </div>
+            </div>
+
+            <div class="floating-badge badge-bottom" aria-hidden="true">
+              <span class="badge-icon badge-icon-peach">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5 2a8 8 0 11-16 0 8 8 0 0116 0z"/>
+                </svg>
+              </span>
+              <div>
+                <strong>9 Sertifikat Resmi</strong>
+                <span>Dicoding, AI &amp; Akademik</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         BAGIAN TENTANG SAYA (ABOUT SECTION)
+         ========================================================= -->
+    <section class="about section" id="about">
+      <div class="container">
+        <div class="about-shell reveal">
+          <div class="about-header">
+            <span class="section-tag">Profil Pribadi</span>
+            <h2 class="section-title">Sedikit Tentang Saya.</h2>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-narrative">
+              <p>
+                Saya adalah mahasiswa Informatika yang memiliki ketertarikan pada perkembangan teknologi dan dunia kreatif digital.
+              </p>
+              <p>
+                Dengan latar belakang pendidikan Rekayasa Perangkat Lunak, saya mulai mengenal proses pengembangan perangkat lunak dan semakin tertarik untuk mengeksplorasi bidang Web Development serta UI/UX Design.
+              </p>
+              <p>
+                Saya dikenal sebagai pribadi yang kreatif, teliti, dan menyukai kerapian dalam mengerjakan sesuatu. Saya juga senang belajar melalui pengalaman, baik dari kegiatan organisasi, kepanitiaan, maupun proyek akademik.
+              </p>
+              <p class="about-highlight">
+                Bagi saya, proses berkembang bukan hanya tentang memperoleh pengetahuan, tetapi juga tentang bagaimana menerapkannya menjadi sesuatu yang bermanfaat.
+              </p>
+            </div>
+
+            <aside class="about-aside" aria-label="Karakteristik pribadi dan minat utama">
+              <div class="editorial-card">
+                <h3 class="editorial-card-title">Karakteristik Pribadi</h3>
+                <ul class="pill-list">
+                  <li class="pill-item">Kreatif</li>
+                  <li class="pill-item">Teliti</li>
+                  <li class="pill-item">Teratur</li>
+                </ul>
+              </div>
+
+              <div class="editorial-card">
+                <h3 class="editorial-card-title">Minat Utama</h3>
+                <ul class="pill-list">
+                  <li class="pill-item pill-peach">Teknologi</li>
+                  <li class="pill-item pill-peach">UI/UX Design</li>
+                  <li class="pill-item pill-peach">Web Development</li>
+                </ul>
+              </div>
+
+              <div class="editorial-card editorial-quote">
+                <span class="quote-label">Identitas</span>
+                <p>Mahasiswa Informatika | UI/UX Design | Web Development</p>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         BAGIAN PENDIDIKAN (EDUCATION SECTION)
+         Catatan: Perbarui tanggal placeholder SMK Negeri 2 Kota Tebing Tinggi bila diperlukan.
+         ========================================================= -->
+    <section class="education section" id="education">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">Perjalanan Akademik</span>
+          <h2 class="section-title">Riwayat Pendidikan.</h2>
+          <p class="section-subtitle">
+            Membangun fondasi yang kuat dari pendidikan kejuruan rekayasa perangkat lunak hingga jenjang sarjana Informatika.
+          </p>
+        </div>
+
+        <ol class="timeline" aria-label="Linimasa pendidikan">
+          <li class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <article class="timeline-card">
+              <div class="timeline-top">
+                <span class="timeline-period">2024 – Sekarang</span>
+                <span class="timeline-badge">Semester 5</span>
+              </div>
+              <h3 class="timeline-school">Universitas Islam Negeri Sultan Maulana Hasanuddin Banten</h3>
+              <p class="timeline-program">S1 Informatika</p>
+              <p class="timeline-note">
+                Mahasiswa aktif sejak tahun masuk 2024 (saat ini menempuh Semester 5), berfokus pada penguatan logika pemrograman, desain antarmuka (UI/UX), pengembangan web, serta keterlibatan aktif di organisasi kemahasiswaan.
+              </p>
+            </article>
+          </li>
+
+          <li class="timeline-item reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <article class="timeline-card">
+              <div class="timeline-top">
+                <!-- Placeholder tahun sekolah: ganti [2021] – [2024] sesuai tahun masuk dan lulus -->
+                <span class="timeline-period">[2021] – [2024]</span>
+                <span class="timeline-badge badge-neutral">Sekolah Menengah Kejuruan</span>
+              </div>
+              <h3 class="timeline-school">SMK Negeri 2 Kota Tebing Tinggi</h3>
+              <p class="timeline-program">Rekayasa Perangkat Lunak</p>
+              <p class="timeline-note">
+                Latar belakang pendidikan kejuruan di bidang Rekayasa Perangkat Lunak yang memperkenalkan dasar alur pengembangan perangkat lunak, perancangan antarmuka, dan fondasi pemrograman.
+              </p>
+            </article>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         BAGIAN KEAHLIAN (SKILLS SECTION)
+         Keahlian Teknis & Nonteknis (tanpa persentase kemahiran).
+         ========================================================= -->
+    <section class="skills section" id="skills">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">Kompetensi</span>
+          <h2 class="section-title">Keahlian &amp; Perangkat Kerja.</h2>
+          <p class="section-subtitle">
+            Perangkat teknis untuk pengembangan karya digital yang dipadukan dengan kebiasaan kerja kolaboratif dan terstruktur.
+          </p>
+        </div>
+
+        <div class="skills-wrapper">
+          <div class="skills-group reveal">
+            <div class="skills-group-head">
+              <h3>Keahlian Teknis</h3>
+              <span class="group-count">6 Perangkat &amp; Teknologi Utama</span>
+            </div>
+
+            <div class="skills-grid">
+              <article class="skill-card">
+                <div class="skill-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M4 4l1.5 14.5L12 21l6.5-2.5L20 4H4z"/>
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M8.5 9h7l-.3 3H9.2l.2 2.5 2.6.8 2.6-.8.2-1.5"/>
+                  </svg>
+                </div>
+                <div class="skill-info">
+                  <h4>HTML</h4>
+                  <p>Struktur halaman web yang semantik dan mudah diakses</p>
+                </div>
+              </article>
+
+              <article class="skill-card">
+                <div class="skill-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M4 4l1.5 14.5L12 21l6.5-2.5L20 4H4z"/>
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M8 8.5h8l-.5 5-3.5 1.2-3.5-1.2"/>
+                  </svg>
+                </div>
+                <div class="skill-info">
+                  <h4>CSS</h4>
+                  <p>Tata letak responsif, sistem gaya visual, dan animasi antarmuka</p>
+                </div>
+              </article>
+
+              <article class="skill-card">
+                <div class="skill-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <rect x="4" y="4" width="16" height="16" rx="3"/>
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M10 10v5a2 2 0 0 1-2 2m5-6.5c0-1 .8-1.5 2-1.5s2 .5 2 1.5c0 2-3.5 1.5-3.5 3.5 0 1 .8 1.5 2 1.5s2-.6 2-1.5"/>
+                  </svg>
+                </div>
+                <div class="skill-info">
+                  <h4>JavaScript</h4>
+                  <p>Interaksi DOM, pengelolaan status, dan logika sisi klien</p>
+                </div>
+              </article>
+
+              <article class="skill-card">
+                <div class="skill-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 4h3v5H9a2.5 2.5 0 1 1 0-5zm3 0h3a2.5 2.5 0 1 1 0 5h-3V4zM9 9.5h3v5H9a2.5 2.5 0 1 1 0-5zm6 2.5a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0zM9 15h3v2.5a2.5 2.5 0 1 1-3-2.5z"/>
+                  </svg>
+                </div>
+                <div class="skill-info">
+                  <h4>Figma</h4>
+                  <p>Pembuatan kerangka antarmuka UI/UX, sistem desain, dan prototipe</p>
+                </div>
+              </article>
+
+              <article class="skill-card">
+                <div class="skill-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <circle cx="12" cy="12" r="8"/>
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M14.5 9.5a3.5 3.5 0 1 0 0 5"/>
+                  </svg>
+                </div>
+                <div class="skill-info">
+                  <h4>Canva</h4>
+                  <p>Komunikasi visual, materi publikasi, dan tata letak grafis</p>
+                </div>
+              </article>
+
+              <article class="skill-card">
+                <div class="skill-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M6 4h9l4 4v12a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1z"/>
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M14 4v5h5M8.5 13h7M8.5 16.5h5"/>
+                  </svg>
+                </div>
+                <div class="skill-info">
+                  <h4>Microsoft Office</h4>
+                  <p>Dokumentasi terstruktur, pelaporan, dan materi presentasi</p>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="skills-group reveal">
+            <div class="skills-group-head">
+              <h3>Keahlian Nonteknis</h3>
+              <span class="group-count">5 Keunggulan Utama</span>
+            </div>
+
+            <div class="skills-grid skills-grid-soft">
+              <article class="skill-card skill-card-soft">
+                <div class="skill-icon icon-peach" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M7 10h10M7 14h6m-8 6 2.8-3H18a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H6a3 3 0 0 0-3 3v7a3 3 0 0 0 2 2.8V20z"/>
+                  </svg>
+                </div>
+                <div class="skill-info">
+                  <h4>Komunikasi</h4>
+                  <p>Koordinasi yang jelas dalam tim maupun hubungan eksternal</p>
+                </div>
+              </article>
+
+              <article class="skill-card skill-card-soft">
+                <div class="skill-icon icon-peach" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M16 11a3 3 0 1 0-3-3 3 3 0 0 0 3 3zM8 12a2.5 2.5 0 1 0-2.5-2.5A2.5 2.5 0 0 0 8 12zm8 2c-2.7 0-5 1.3-5 3v2h10v-2c0-1.7-2.3-3-5-3zM8 14c-2.2 0-4 1.1-4 2.5V19h5"/>
+                  </svg>
+                </div>
+                <div class="skill-info">
+                  <h4>Kerja Sama Tim</h4>
+                  <p>Pelaksanaan kerja kolaboratif dalam berbagai kepanitiaan acara</p>
+                </div>
+              </article>
+
+              <article class="skill-card skill-card-soft">
+                <div class="skill-icon icon-peach" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 18h6m-5 3h4M8.5 14.5C7 13.3 6 11.5 6 9.5a6 6 0 1 1 12 0c0 2-1 3.8-2.5 5-.6.5-1 1.2-1 2v.5h-5v-.5c0-.8-.4-1.5-1-2z"/>
+                  </svg>
+                </div>
+                <div class="skill-info">
+                  <h4>Kreativitas</h4>
+                  <p>Mengeksplorasi konsep visual yang segar dan gagasan digital baru</p>
+                </div>
+              </article>
+
+              <article class="skill-card skill-card-soft">
+                <div class="skill-icon icon-peach" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M14.7 6.3a4 4 0 0 0-5.4 5.4L4 17l3 3 5.3-5.3a4 4 0 0 0 5.4-5.4l-2.2 2.2-2.5-2.5 2.2-2.2z"/>
+                  </svg>
+                </div>
+                <div class="skill-info">
+                  <h4>Pemecahan Masalah</h4>
+                  <p>Menyusun alur pengguna dan solusi praktis secara terarah</p>
+                </div>
+              </article>
+
+              <article class="skill-card skill-card-soft">
+                <div class="skill-icon icon-peach" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <circle cx="11" cy="11" r="6"/>
+                    <path stroke-linecap="round" stroke-linejoin="round" d="m20 20-4.35-4.35M9 11l1.5 1.5L13.5 9.5"/>
+                  </svg>
+                </div>
+                <div class="skill-info">
+                  <h4>Ketelitian</h4>
+                  <p>Pengerjaan yang rapi dalam keselarasan tampilan maupun administrasi</p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         BAGIAN PENGALAMAN (EXPERIENCE SECTION)
+         Organisasi Kemahasiswaan & Kepanitiaan
+         ========================================================= -->
+    <section class="experience section" id="experience">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">Kepemimpinan &amp; Keterlibatan</span>
+          <h2 class="section-title">Pengalaman Organisasi &amp; Kepanitiaan.</h2>
+          <p class="section-subtitle">
+            Bertumbuh melalui pengalaman administrasi, koordinasi, publikasi kreatif, dan pelaksanaan berbagai kegiatan kampus.
+          </p>
+        </div>
+
+        <div class="experience-columns">
+          <div class="experience-block reveal">
+            <h3 class="block-heading">
+              <span class="heading-dot" aria-hidden="true"></span>
+              <span>Organisasi Kemahasiswaan</span>
+            </h3>
+            <div class="experience-list">
+              <article class="exp-card exp-card-featured">
+                <div class="exp-head">
+                  <span class="exp-year">2026</span>
+                  <span class="exp-type">Organisasi</span>
+                </div>
+                <h4 class="exp-org">DEMA Fakultas Sains dan Teknologi</h4>
+                <p class="exp-role">Sekretaris Bidang Eksternal</p>
+                <p class="exp-desc">
+                  Bertanggung jawab dalam administrasi organisasi, pengelolaan dokumen, dan koordinasi kegiatan.
+                </p>
+              </article>
+
+              <article class="exp-card exp-card-featured">
+                <div class="exp-head">
+                  <span class="exp-year">2025–2026</span>
+                  <span class="exp-type">Organisasi</span>
+                </div>
+                <h4 class="exp-org">HMPS Informatika</h4>
+                <p class="exp-role">Sekretaris Bidang Pemberdayaan Perempuan</p>
+                <p class="exp-desc">
+                  Bertanggung jawab dalam administrasi bidang dan mendukung pelaksanaan program kerja.
+                </p>
+              </article>
+            </div>
+          </div>
+
+          <div class="experience-block reveal">
+            <h3 class="block-heading">
+              <span class="heading-dot heading-dot-peach" aria-hidden="true"></span>
+              <span>Kepanitiaan &amp; Divisi Acara</span>
+            </h3>
+            <div class="experience-list">
+              <article class="exp-card">
+                <div class="exp-head">
+                  <span class="exp-year">2026</span>
+                  <span class="exp-type exp-type-peach">Kepanitiaan</span>
+                </div>
+                <h4 class="exp-org">PBAK 2026</h4>
+                <p class="exp-role">Divisi Acara</p>
+                <p class="exp-desc">
+                  Terlibat dalam persiapan dan pelaksanaan rangkaian acara.
+                </p>
+              </article>
+
+              <article class="exp-card">
+                <div class="exp-head">
+                  <span class="exp-year">2026</span>
+                  <span class="exp-type exp-type-peach">Kepanitiaan</span>
+                </div>
+                <h4 class="exp-org">Festology 2026</h4>
+                <p class="exp-role">Divisi Acara</p>
+                <p class="exp-desc">
+                  Terlibat dalam persiapan, koordinasi, dan pelaksanaan rangkaian kegiatan.
+                </p>
+              </article>
+
+              <article class="exp-card">
+                <div class="exp-head">
+                  <span class="exp-year">2025</span>
+                  <span class="exp-type exp-type-peach">Kepanitiaan</span>
+                </div>
+                <h4 class="exp-org">PBAK 2025</h4>
+                <p class="exp-role">Divisi PDD (Publikasi, Dekorasi, dan Dokumentasi)</p>
+                <p class="exp-desc">
+                  Membantu publikasi, dekorasi, dan dokumentasi kegiatan.
+                </p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         BAGIAN SERTIFIKAT (CERTIFICATES SECTION)
+         Sembilan sertifikat asli dengan filter kategori & lightbox.
+         ========================================================= -->
+    <section class="certificates section" id="certificates">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">Sertifikasi &amp; Apresiasi</span>
+          <h2 class="section-title">Sertifikat &amp; Penghargaan.</h2>
+          <p class="section-subtitle">
+            Sembilan sertifikat resmi pada bidang pengembangan web teknis, konferensi internasional, lokakarya, dan kegiatan akademik.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter sertifikat berdasarkan kategori">
+          <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">
+            Semua <span class="filter-count">9</span>
+          </button>
+          <button type="button" class="filter-btn" data-filter="technical" role="tab" aria-selected="false">
+            Sertifikasi Teknis <span class="filter-count">3</span>
+          </button>
+          <button type="button" class="filter-btn" data-filter="conference" role="tab" aria-selected="false">
+            Konferensi &amp; Lokakarya <span class="filter-count">4</span>
+          </button>
+          <button type="button" class="filter-btn" data-filter="academic" role="tab" aria-selected="false">
+            Kegiatan Akademik <span class="filter-count">2</span>
+          </button>
+        </div>
+
+        <div class="cert-grid" id="certGrid">
+          <!-- Kartu sertifikat dirender secara dinamis dari daftar CERTIFICATES di script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         BAGIAN PROYEK (PROJECTS SECTION)
+         Empat Proyek Individu dengan modal detail & galeri layar.
+         ========================================================= -->
+    <section class="projects section" id="projects">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">Karya Pilihan</span>
+          <h2 class="section-title">Proyek Kreatif Pilihan.</h2>
+          <p class="section-subtitle">Mengubah gagasan menjadi pengalaman digital yang bermakna.</p>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <!-- Kartu proyek dirender secara dinamis dari daftar PROJECTS di script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         BAGIAN TUJUAN PRIBADI (GOALS SECTION)
+         ========================================================= -->
+    <section class="goals section" id="goals">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-tag">Visi Masa Depan</span>
+          <h2 class="section-title">Arah &amp; Tujuan ke Depan.</h2>
+          <p class="section-subtitle">
+            Aspirasi yang membimbing langkah saya menuju kemandirian pribadi, kesiapan karier profesional, dan pencapaian pendidikan yang bermakna.
+          </p>
+        </div>
+
+        <div class="goals-grid">
+          <article class="goal-card reveal">
+            <span class="goal-number">01</span>
+            <h3>Pengembangan Diri</h3>
+            <p>
+              Menjadi pribadi yang mandiri dan memiliki kebebasan dalam menentukan arah hidup. Saya ingin membangun penghasilan sendiri, mampu memenuhi kebutuhan secara mandiri, dan memiliki kesempatan untuk menjelajahi berbagai pengalaman baru.
+            </p>
+          </article>
+
+          <article class="goal-card reveal">
+            <span class="goal-number">02</span>
+            <h3>Tujuan Karier</h3>
+            <p>
+              Menjadi profesional di bidang teknologi dengan keahlian yang relevan dengan kebutuhan industri, serta terus mengembangkan kemampuan agar mampu beradaptasi dengan perkembangan teknologi.
+            </p>
+          </article>
+
+          <article class="goal-card reveal">
+            <span class="goal-number">03</span>
+            <h3>Tujuan Pendidikan</h3>
+            <p>
+              Menyelesaikan pendidikan Informatika dengan bekal nyata, bukan hanya gelar akademik, tetapi juga pengalaman magang, portofolio proyek, dan keterampilan yang siap diterapkan di dunia kerja.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         BAGIAN KONTAK (CONTACT SECTION)
+         Email, Salin Email, Instagram, GitHub.
+         ========================================================= -->
+    <section class="contact section" id="contact">
+      <div class="container">
+        <div class="contact-card reveal">
+          <div class="contact-ornament" aria-hidden="true"></div>
+          <div class="contact-content">
+            <span class="section-tag">Mari Berkolaborasi</span>
+            <h2 class="section-title">Mari Menciptakan Sesuatu Bersama.</h2>
+            <p class="contact-desc">
+              Tertarik berdiskusi seputar UI/UX Design, pengembangan web, kolaborasi proyek, atau peluang belajar baru? Jangan ragu untuk menghubungi saya melalui email maupun platform di bawah ini.
+            </p>
+
+            <div class="contact-email-box">
+              <div class="email-display">
+                <span class="email-label">Email Langsung</span>
+                <a href="mailto:sriasrinapitupulu@gmail.com" class="email-address">sriasrinapitupulu@gmail.com</a>
+              </div>
+              <div class="email-actions">
+                <a href="mailto:sriasrinapitupulu@gmail.com" class="btn btn-primary">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16v12H4z"/>
+                    <path stroke-linecap="round" stroke-linejoin="round" d="m4 7 8 6 8-6"/>
+                  </svg>
+                  <span>Kirim Email</span>
+                </a>
+                <button type="button" class="btn btn-secondary" id="copyEmailBtn" data-email="sriasrinapitupulu@gmail.com">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <rect x="9" y="9" width="11" height="11" rx="2"/>
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+                  </svg>
+                  <span id="copyEmailLabel">Salin Email</span>
+                </button>
+              </div>
+              <p class="copy-feedback" id="copyFeedback" role="status" aria-live="polite"></p>
+            </div>
+
+            <div class="social-row">
+              <a
+                href="https://instagram.com/srisyafna70"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-link"
+              >
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+                  <rect x="3" y="3" width="18" height="18" rx="5"/>
+                  <circle cx="12" cy="12" r="4"/>
+                  <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+                </svg>
+                <div>
+                  <span class="social-platform">Instagram</span>
+                  <span class="social-handle">@srisyafna70</span>
+                </div>
+              </a>
+
+              <a
+                href="https://github.com/asri245"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-link"
+              >
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/>
+                </svg>
+                <div>
+                  <span class="social-platform">GitHub</span>
+                  <span class="social-handle">github.com/asri245</span>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       BAGIAN KAKI HALAMAN (FOOTER)
+       ========================================================= -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-logo">
+          <span class="brand-dot" aria-hidden="true"></span>
+          <span>Asri Napitupulu</span>
+        </span>
+        <p>Mahasiswa Informatika &amp; Design UI/UX &amp; Web Depelopment</p>
+      </div>
+      <p class="footer-copy">&copy; 2026 Sri Asri Napitupulu. Dibangun dengan HTML5, CSS3, dan JavaScript.</p>
+    </div>
+  </footer>
+
+  <!-- Tombol kembali ke atas -->
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Kembali ke atas">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+      <path stroke-linecap="round" stroke-linejoin="round" d="M12 19V5m-6 6 6-6 6 6"/>
+    </svg>
+  </button>
+
+  <!-- =========================================================
+       MODAL LIGHTBOX SERTIFIKAT
+       ========================================================= -->
+  <div class="modal-overlay" id="certLightbox" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle" hidden>
+    <div class="lightbox-dialog">
+      <button type="button" class="modal-close" id="lightboxClose" aria-label="Tutup pratinjau sertifikat">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 6l12 12M18 6 6 18"/>
+        </svg>
+      </button>
+
+      <div class="lightbox-media">
+        <button type="button" class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Sertifikat sebelumnya">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="m15 18-6-6 6-6"/>
+          </svg>
+        </button>
+
+        <img src="" alt="" id="lightboxImg" class="lightbox-img">
+
+        <button type="button" class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Sertifikat berikutnya">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="m9 6 6 6-6 6"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="lightbox-caption">
+        <div class="lightbox-meta-row">
+          <span class="cert-type-badge" id="lightboxType"></span>
+          <span class="lightbox-counter" id="lightboxCounter"></span>
+        </div>
+        <h3 id="lightboxTitle"></h3>
+        <p id="lightboxMeta"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       MODAL DETAIL PROYEK
+       ========================================================= -->
+  <div class="modal-overlay" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="projectModalTitle" hidden>
+    <div class="project-dialog">
+      <button type="button" class="modal-close" id="projectModalClose" aria-label="Tutup detail proyek">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 6l12 12M18 6 6 18"/>
+        </svg>
+      </button>
+
+      <div class="project-modal-body">
+        <div class="project-gallery">
+          <div class="gallery-stage">
+            <img src="" alt="" id="modalMainImg" class="gallery-main-img">
+            <button type="button" class="gallery-arrow gallery-prev" id="galleryPrev" aria-label="Tangkapan layar proyek sebelumnya">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="m15 18-6-6 6-6"/>
+              </svg>
+            </button>
+            <button type="button" class="gallery-arrow gallery-next" id="galleryNext" aria-label="Tangkapan layar proyek berikutnya">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="m9 6 6 6-6 6"/>
+              </svg>
+            </button>
+          </div>
+          <p class="gallery-caption" id="modalImgCaption"></p>
+          <div class="gallery-thumbs" id="modalThumbs"></div>
+        </div>
+
+        <div class="project-details">
+          <div class="project-badges" id="modalBadges"></div>
+          <h3 class="project-modal-title" id="projectModalTitle"></h3>
+          <p class="project-modal-desc" id="modalDescription"></p>
+
+          <dl class="project-specs" id="modalSpecs"></dl>
+
+          <div class="project-features-wrap">
+            <h4>Fitur Utama</h4>
+            <ul class="project-features-list" id="modalFeatures"></ul>
+          </div>
+
+          <div class="project-modal-actions">
+            <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary" id="modalCta">
+              <span id="modalCtaLabel">Jelajahi Prototipe</span>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M14 5h5v5m0-5-9 9M19 14v5a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h5"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
